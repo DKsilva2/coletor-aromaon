@@ -1,0 +1,402 @@
+[
+ {
+  "marca": "Afnan",
+  "produto": "TURATHI BLUE 90 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Afnan",
+  "produto": "TURATHI ELECTRIC 90 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Al-Ward-Al-Wataniah",
+  "produto": "SHAGAF FEM",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Al-Wataniah",
+  "produto": "ATTAR AL WESAL 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Al-Wataniah",
+  "produto": "SABAH 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Al-Wataniah",
+  "produto": "SABAH AL WARD SUGAR 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Al-Wataniah",
+  "produto": "SHOUQ 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Al-Wataniah",
+  "produto": "TIARA 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "CLUB NUIT ICONIC BLUE 105 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "CLUB NUIT MALEKA 105 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "ODYSSEY CANDEE SPEC EDIT 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "ODYSSEY DUBAI CHOCOLAT 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "ODYSSEY MANDARIN SKY 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "YUM YUM 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Armaf",
+  "produto": "CLUB NUIT INTENSE MAN TOILETTE",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Bogart",
+  "produto": "JACQUES BOGART SILVER SCENT 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Britney-Spears",
+  "produto": "FANTASY 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Bvlgari",
+  "produto": "MAN IN BLACK 100ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Carolina-Herrera",
+  "produto": "VIP ROSÉ PARFU 212",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Frech-Avenue",
+  "produto": "SPECTRE GHOST 80 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "French-Avenue",
+  "produto": "LIQUID BRUN 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "La-Belle",
+  "produto": "FAKHAR ROSE 200 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "NOBLE AMEER 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "NOBLE SAFEER 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "NOBLE WAZEER 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ANA ABIYEDH ROUGE 60 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ANGHAM SECOND SONG 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ASAD 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ASAD ELIXIR 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ASAD ZANZIBAR 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ASDAAF AMEERAT AL ARAB 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "BADEE AL OUD SUBLIME 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "DALAL 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ECLAIRE 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "FAKHAR BLACK 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "FAKHAR EXTRAIT 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "FAKHAR PLATIN 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "FAKHAR ROSE GOLD 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "KHAMRAH 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "KIDS HAPPY BRUSH 75 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "KIT MINI BADE PCÇS 5 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "MUSAMAM WHITE INTENSE 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "OPULENT DUBAI 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "PRIDE QUEEN OF ARABIA 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "QAED AL FURSAN UNLIMITED 90 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "YARA CANDY 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "YARA ELIXIR 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "YARA ROSA 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "ASAD BOURBON 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "EMAAN 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "HAYA 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "SAKEENA 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Lattafa",
+  "produto": "YARA TOUS 100 ML",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Maison-Alahambra",
+  "produto": "LÉONIE 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "AVANT RUBY 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "B.A.D FEMME",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "BAD FEMME 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "CHANTS TENDERINA",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "COMO MOISELLE 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "GALATEA",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "GLACIER BELLA 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "GLACIER BOLD",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "GLACIER GOLD 30 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "GLACIER POUR HOMME 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "VIVACITE 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "VIVACITE 30 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "VIVACITE INTENSA 30 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "PERSEUS 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "PHILOS PURA",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "PHILOS ROSSO 30 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "SALVO",
+  "preciso": "caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "VICTORIOSO MYTH 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Alhambra",
+  "produto": "YEAH MAN 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Maison-Asrar",
+  "produto": "VANILLA VOYAGE 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Mini-Brand-Collection",
+  "produto": "NO.320 CREED AVENTUS 25 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Paris-Corner",
+  "produto": "OPHIDIAN MANGO BLISS PARFU",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Rabanne",
+  "produto": "RABANNE1 MILLION 100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "The-Kingdom",
+  "produto": "100 ML",
+  "preciso": "frasco_e_caixa"
+ },
+ {
+  "marca": "Victoria-Secret",
+  "produto": "BOY LATION COCONUT PASSION 236 ML",
+  "preciso": "frasco_e_caixa"
+ }
+]

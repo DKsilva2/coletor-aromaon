@@ -1,0 +1,35 @@
+# Copie este arquivo para .github/workflows/coletor.yml no seu repositorio.
+# Roda no IP do GitHub (nao no seu) -> nao sofre o bloqueio 429.
+name: Coletor de fotos Aroma On
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *"    # todo dia, 09:00 UTC (05:00 no MT)
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Coletar candidatas
+        run: python coletor_fotos.py
+        env:
+          PAUSA: "3.5"
+          MIN_PX: "800"
+      - name: Guardar as fotos (artefato)
+        uses: actions/upload-artifact@v4
+        with:
+          name: fotos-candidatas
+          path: saida/
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Guardar o log de fontes
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-fontes
+          path: coletor-log.jsonl
+          if-no-files-found: warn
