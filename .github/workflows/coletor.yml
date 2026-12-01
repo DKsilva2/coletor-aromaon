@@ -1,5 +1,4 @@
-# Copie este arquivo para .github/workflows/coletor.yml no seu repositorio.
-# Roda no IP do GitHub (nao no seu) -> nao sofre o bloqueio 429.
+# Roda no IP do GitHub (nao no do dono) -> nao sofre o bloqueio 429.
 name: Coletor de fotos Aroma On
 on:
   workflow_dispatch:
@@ -15,11 +14,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet pillow
-      - name: Coletar candidatas
+      - name: Coletar candidatas (catalogo + busca DDG/Bing)
         run: python coletor_fotos.py
         env:
-          PAUSA: "3.5"
-          MIN_PX: "800"
+          PAUSA: "3.5"          # pausa entre pedidos de catalogo (s)
+          PISO_PX: "500"        # piso aceitavel (dono: aceita menor se nao houver grande)
+          MIN_MATCH: "0.8"      # casamento apertado dos tokens do alvo
+          MAX_POR_PRODUTO: "8"  # maximo de candidatas por produto
+          MAX_BUSCAS: "40"      # teto de buscas (DDG+Bing) por rodada, com retomada
+          PAUSA_BUSCA_MIN: "3"  # pausa entre buscas (min)
+          PAUSA_BUSCA_MAX: "6"  # pausa entre buscas (max)
       - name: Guardar as fotos (artefato)
         uses: actions/upload-artifact@v4
         with:
